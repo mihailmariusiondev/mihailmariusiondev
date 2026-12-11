@@ -5,6 +5,7 @@ Full Stack Developer & AI Engineer. I build AI agents and the tools they use.
 🤖 **Agents**
 - [node01-mcp](https://github.com/mihailmariusiondev/node01-mcp): open MCP server template for your own agents
 - [transcribe](https://github.com/mihailmariusiondev/transcribe): audio, video and PDF to text with a spend cap
+- [msgr](https://github.com/mihailmariusiondev/msgr): Facebook Messenger from the terminal, inbox and encrypted chats
 - [grabador](https://github.com/mihailmariusiondev/grabador): Android recorder with AI transcripts and search
 - [arkantranscripter](https://github.com/mihailmariusiondev/arkantranscripter): Telegram bot that transcribes audio and video
 
