@@ -20,4 +20,4 @@ Full Stack Developer & AI Engineer. I build AI agents and the tools they use.
 - [justro-cli](https://github.com/mihailmariusiondev/justro-cli): court case records and hearings
 - [regista-mol-cli](https://github.com/mihailmariusiondev/regista-mol-cli): municipal official gazettes
 
-Python · TypeScript · Angular · LLMs
+Python · TypeScript · Angular · AI agents
