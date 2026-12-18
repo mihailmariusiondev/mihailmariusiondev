@@ -3,6 +3,7 @@
 Full Stack Developer & AI Engineer. I build AI agents and the tools they use.
 
 🤖 **Agents**
+- [setter-agent](https://github.com/mihailmariusiondev/setter-agent): Cloudflare Python Worker behind a chat that answers from a profile text and qualifies visitors
 - [node01-mcp](https://github.com/mihailmariusiondev/node01-mcp): open MCP server template for your own agents
 - [transcribe](https://github.com/mihailmariusiondev/transcribe): audio, video and PDF to text with a spend cap
 - [msgr](https://github.com/mihailmariusiondev/msgr): Facebook Messenger from the terminal, inbox and encrypted chats
