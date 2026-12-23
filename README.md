@@ -7,12 +7,12 @@ SYSTEM SNAPSHOT
 ├── Public CLIs ........... 12 repos (Python, Go) · nearly 1,000 tests
 ├── Agent runtime ......... LangGraph · FastAPI · MCP (Streamable HTTP) · Cloudflare Workers
 ├── Data pipelines ........ Firecrawl · Apify · Playwright · DuckDB
-└── Upstream OSS .......... 4 merged PRs in jackwener/OpenCLI
+└── Upstream OSS .......... 5 fixes landed in jackwener/OpenCLI
 ```
 
 ### Agent Orchestration & Protocols
 
-- **[setter-agent](https://github.com/mihailmariusiondev/setter-agent)**: Stateless `POST /chat` LangGraph state machine (`think → update | fallback`) running on Cloudflare Python Workers with Pydantic structured outputs, Gemini/Groq model fallback with per-key cooldown, and offline mocked tests.
+- **[cv-agent](https://github.com/mihailmariusiondev/cv-agent)**: Cloudflare Python Worker that answers questions about a CV page with RAG (LlamaIndex index, LangGraph graph, LangChain prompt, FastAPI, Pydantic), with an eval script and a 50-question comparison against full context.
 - **[node01-mcp](https://github.com/mihailmariusiondev/node01-mcp)**: Open Python MCP server template (Streamable HTTP) exposing a skill catalogue (`list`, `search`, `load`) with optional Telegram, WhatsApp, and guarded shell tools.
 
 ### Agent-Ready CLIs (12 Public Repos)
@@ -30,7 +30,7 @@ Instead of brittle browser loops, agents call typed CLIs with predictable output
 
 ### Open Source Contributions
 
-- **4 merged PRs** in [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) (Gemini `#2638`/`#2639`, DeepSeek `#2640`, Grok `#2641`, each shipped with tests).
+- **5 fixes landed** in [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) (4 merged PRs, Gemini `#2638`/`#2639`, DeepSeek `#2640` and Grok `#2641`, each shipped with tests, plus the ChatGPT adapter via `#2615`).
 - Reported bugs fixed by maintainers in `steipete/birdclaw`, `openclaw/notcrawl`, `plastic-labs/honcho`, `rohitg00/agentmemory`, and `dyoshikawa/rulesync`.
 
 Stack: Python · TypeScript · Angular · FastAPI · LangGraph · SQLite · DuckDB · Claude Code / Codex / OpenCode / MCP
